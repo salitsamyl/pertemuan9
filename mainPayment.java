@@ -7,16 +7,16 @@ public class mainPayment {
         payment p2 = new eWallet();
         payment p3 = new kartuKredit();
 
-        p1.prosesPembayaran(100000);
+        p1.prosesPembayaran(900000);
         p1.cetakStruk();
         System.out.print("\n");
         
 
-        p2.prosesPembayaran(50000);
+        p2.prosesPembayaran(20000);
         p2.cetakStruk();
         System.out.print("\n");
 
-        p3.prosesPembayaran(200000);
+        p3.prosesPembayaran(150000);
         p3.cetakStruk();
     }
 }
